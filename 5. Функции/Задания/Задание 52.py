@@ -1,15 +1,16 @@
-def is_prime(n):
-
-    for i in range(2, n):
+def is_perfect(n):
+    a = 0
+    for i in range(1,n):
         if n % i == 0:
-
+            a += i
+    return a == n
 
 
 n = int(input())
 count = 0
 num = 2
 while count < n:
-    if is_prime(num) == num:
+    if is_perfect(num):
         print(num,end=" ")
         count += 1
     num += 1

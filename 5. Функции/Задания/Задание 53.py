@@ -1,13 +1,19 @@
-def poliandrom(n):
+def is_palindrome(n):
+    c = n
+    a = 0
     while n > 0:
-
+        b = n % 10
+        a = a * 10 + b
+        n //= 10
+    return a == c
 
 
 a = int(input())
 b = int(input())
 count = 0
-while a <= b:
-    if poliandrom(a):
-        print(a,end=" ")
+num = a
+while num <= b:
+    if is_palindrome(num):
+        print(num, end=" ")
         count += 1
-    a += 1
+    num += 1
