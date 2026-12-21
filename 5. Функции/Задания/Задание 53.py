@@ -17,3 +17,5 @@ while num <= b:
         print(num, end=" ")
         count += 1
     num += 1
+if count == 0:
+    print("Нет палиндромов")

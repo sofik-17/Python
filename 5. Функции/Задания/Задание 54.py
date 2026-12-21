@@ -10,10 +10,10 @@ N = int(input())
 a = 0
 for i in range(1,N+1):
     b = sum_divisors(i)
-    if b > i == sum_divisors(b):
+    if i > b and sum_divisors(b) == i:
         if a > 0:
-            print(",", end="")
-        print(f"({i},{b})", end = "")
+            print(",", end=" ")
+        print(f"({b}, {i})", end = "")
         a += 1
 if a == 0:
     print("Нет дружественных чисел")
